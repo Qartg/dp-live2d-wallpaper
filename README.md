@@ -2,7 +2,7 @@
 
 An interactive Live2D wallpaper for [Wallpaper Engine](https://store.steampowered.com/app/431960/Wallpaper_Engine/), built around the free DeepSeek-chan model. She lives on your desktop: she reacts to your cursor and clicks, likes being petted, dances to your music and gets sleepy at night.
 
-![Idle wallpaper preview](docs/hero.gif)
+<p align="center"><img src="docs/hero.gif" alt="Idle wallpaper preview" width="100%"></p>
 
 **See it live:** [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3851750553). Subscribe there if you just want to use the wallpaper.
 
@@ -15,23 +15,28 @@ An interactive Live2D wallpaper for [Wallpaper Engine](https://store.steampowere
 - **Lines in 3 languages.** Speech bubbles in English, Russian and Chinese.
 - **Settings in Wallpaper Engine.** Background color, language, speech bubbles on/off, size, position, mouse drag, background dust, FPS limit.
 
-![Poke reactions](docs/reactions.gif)
-
-![Beat-synced dancing](docs/dance.gif)
+| Reactions | Beat-synced dance |
+| :---: | :---: |
+| ![Poke reactions](docs/reactions.gif) | ![Beat-synced dancing](docs/dance.gif) |
 
 ## Running it yourself
 
 The repository holds only the code. The model and Live2D Cubism Core belong to their owners and are not included:
 
-1. **Clone the repo and fetch Cubism Core** (on macOS/Linux use `curl` instead of `curl.exe`):
+1. **Clone the repository:**
 
 ```bash
 git clone https://github.com/Qartg/dp-live2d-wallpaper.git
 cd dp-live2d-wallpaper
-curl.exe -fsSL https://cubism.live2d.com/sdk-web/cubismcore/live2dcubismcore.min.js -o lib/live2dcubismcore.min.js
 ```
 
-2. **Add the model.** Download the free DeepSeek-chan model from [VGen](https://vgen.co/KAMIYA/product/deepseek-chan-deepseek-free-live2d-model-layered-psd-psd/1c55a71a-2747-4616-819d-2dc0a934089d) and unpack it into `model/DeepSeek/` so that `model/DeepSeek/大肥鱼.model3.json` exists.
+2. **Fetch Live2D Cubism Core** into `lib/` (use `curl` on macOS/Linux):
+
+```bash
+curl.exe -fsSLO --output-dir lib https://cubism.live2d.com/sdk-web/cubismcore/live2dcubismcore.min.js
+```
+
+3. **Add the model.** Download the free DeepSeek-chan model from [VGen](https://vgen.co/KAMIYA/product/deepseek-chan-deepseek-free-live2d-model-layered-psd-psd/1c55a71a-2747-4616-819d-2dc0a934089d) and unpack it into `model/DeepSeek/` so that `model/DeepSeek/大肥鱼.model3.json` exists.
 
 Then pick one of these:
 
