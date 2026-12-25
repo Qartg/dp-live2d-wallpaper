@@ -1,0 +1,129 @@
+{
+  "contentrating": "Everyone",
+  "description": "Interactive Live2D desktop companion with moods, reactions to cursor, clicks and petting, music beat-synced dancing, sleep/idle habits, and EN/RU/ZH lines.\nDeepSeek娘（大肥鱼）桌面互动 Live2D 壁纸：支持多种情绪、鼠标注视与摸头/点击互动、随音乐节拍起舞、夜间打盹以及中/英/俄三语台词。",
+  "file": "index.html",
+  "general": {
+    "localization": {
+      "en-us": {
+        "ui_dsc_lang": "Language",
+        "ui_dsc_lang_auto": "Default",
+        "ui_dsc_speech": "Speech bubbles",
+        "ui_dsc_size": "Size",
+        "ui_dsc_posx": "Horizontal position",
+        "ui_dsc_posy": "Vertical offset",
+        "ui_dsc_drag": "Mouse drag (2× click bg to reset)",
+        "ui_dsc_particles": "Background dust",
+        "ui_dsc_fps": "FPS limit"
+      },
+      "ru-ru": {
+        "ui_dsc_lang": "Язык",
+        "ui_dsc_lang_auto": "По умолчанию",
+        "ui_dsc_speech": "Речевые пузыри",
+        "ui_dsc_size": "Размер",
+        "ui_dsc_posx": "По горизонтали",
+        "ui_dsc_posy": "По вертикали",
+        "ui_dsc_drag": "Перетаскивание (сброс: 2× по фону)",
+        "ui_dsc_particles": "Пылинки на фоне",
+        "ui_dsc_fps": "Лимит FPS"
+      },
+      "zh-chs": {
+        "ui_dsc_lang": "语言",
+        "ui_dsc_lang_auto": "默认",
+        "ui_dsc_speech": "显示对话气泡",
+        "ui_dsc_size": "大小",
+        "ui_dsc_posx": "水平位置",
+        "ui_dsc_posy": "垂直偏移",
+        "ui_dsc_drag": "鼠标拖拽（双击空白重置）",
+        "ui_dsc_particles": "背景微尘",
+        "ui_dsc_fps": "帧率上限"
+      }
+    },
+    "properties": {
+      "schemecolor": {
+        "order": 0,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0.25 0.33 0.62"
+      },
+      "lang": {
+        "options": [
+          { "label": "ui_dsc_lang_auto", "value": "auto" },
+          { "label": "English", "value": "en" },
+          { "label": "Русский", "value": "ru" },
+          { "label": "中文", "value": "zh" }
+        ],
+        "order": 100,
+        "text": "ui_dsc_lang",
+        "type": "combo",
+        "value": "auto"
+      },
+      "speech": {
+        "order": 101,
+        "text": "ui_dsc_speech",
+        "type": "bool",
+        "value": true
+      },
+      "size": {
+        "max": 600,
+        "min": 50,
+        "order": 102,
+        "step": 1,
+        "text": "ui_dsc_size",
+        "type": "slider",
+        "value": 356
+      },
+      "posx": {
+        "max": 150,
+        "min": -50,
+        "order": 103,
+        "step": 1,
+        "text": "ui_dsc_posx",
+        "type": "slider",
+        "value": 50
+      },
+      "posy": {
+        "max": 100,
+        "min": -400,
+        "order": 104,
+        "step": 1,
+        "text": "ui_dsc_posy",
+        "type": "slider",
+        "value": -16
+      },
+      "dragenabled": {
+        "order": 105,
+        "text": "ui_dsc_drag",
+        "type": "bool",
+        "value": true
+      },
+      "particles": {
+        "order": 106,
+        "text": "ui_dsc_particles",
+        "type": "bool",
+        "value": true
+      },
+      "fpslimit": {
+        "options": [
+          { "label": "60", "value": "60" },
+          { "label": "30", "value": "30" }
+        ],
+        "order": 107,
+        "text": "ui_dsc_fps",
+        "type": "combo",
+        "value": "60"
+      }
+    },
+    "supportsaudioprocessing": true,
+    "supportsmedia": true
+  },
+  "preview": "preview.gif",
+  "ratingsex": "none",
+  "ratingviolence": "none",
+  "tags": [
+    "Anime",
+    "Interactive"
+  ],
+  "title": "DeepSeek-chan | DeepSeek娘",
+  "type": "Web",
+  "version": 2
+}

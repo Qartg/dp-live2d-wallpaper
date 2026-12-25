@@ -1,0 +1,7 @@
+# Live2D model: author's license forbids redistribution, download from VGen (see README)
+/model/
+# Live2D Cubism Core: proprietary, download from Live2D (see README)
+/lib/live2dcubismcore.min.js
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>DeepSeek-chan</title>
+<style>
+  html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #1b2350; }
+  #bg { position: fixed; inset: 0; background-size: cover; background-position: center; }
+  /* Soft overhead light and floor/edge vignette layered over the background colour. */
+  #bg::before, #bg::after { content: ""; position: absolute; inset: 0; }
+  #bg::before { background:
+    radial-gradient(60% 75% at 50% 22%, rgba(255,255,255,.22), rgba(255,255,255,0) 70%),
+    linear-gradient(to bottom, rgba(255,255,255,.06), rgba(0,0,0,.22)); }
+  #bg::after { background: radial-gradient(ellipse 85% 80% at 50% 45%, rgba(0,0,0,0) 55%, rgba(5,10,40,.45)); }
+  #stage { position: fixed; inset: 0; }
+  /* Offset above the Windows taskbar; one line per profile credits entry. */
+  #credits { position: fixed; left: 24px; bottom: 72px; white-space: pre-line; color: #fff; opacity: .45;
+    font: 12px/1.6 "Segoe UI", sans-serif; letter-spacing: .03em; pointer-events: none; }
+  #loading { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+    color: #fff; font: 15px "Segoe UI", sans-serif; letter-spacing: 3px; }
+  #err { position: fixed; left: 0; right: 0; top: 0; display: none; padding: 14px 18px; white-space: pre-wrap;
+    font: 13px/1.6 Consolas, monospace; color: #ffd9d9; background: rgba(90,10,10,.94); }
+</style>
+<script>
+(function () {
+  var q = window._dscWE = { gen: null, usr: {}, paused: null };
+  window.wallpaperPropertyListener = {
+    applyGeneralProperties: function (p) { if (p) q.gen = Object.assign(q.gen || {}, p); },
+    applyUserProperties: function (p) { if (p) Object.assign(q.usr, p); },
+    setPaused: function (p) { q.paused = !!p; }
+  };
+})();
+</script>
+</head>
+<body>
+  <div id="bg"></div>
+  <canvas id="stage"></canvas>
+  <div id="credits"></div>
+  <div id="loading">loading…</div>
+  <div id="err"></div>
+  <!-- ?v= busts Wallpaper Engine's script cache when files change. -->
+  <script src="lib/pixi.min.js?v=240"></script>
+  <script src="lib/live2dcubismcore.min.js?v=240"></script>
+  <script src="lib/pixi-live2d-display-cubism4.min.js?v=240"></script>
+  <script src="profiles/deepseek-chan.js?v=240"></script>
+  <script src="js/lines.js?v=240"></script>
+  <script src="js/brain.js?v=240"></script>
+  <script src="js/talk.js?v=240"></script>
+  <script src="js/tune.js?v=240"></script>
+  <script src="js/shell.js?v=240"></script>
+</body>
+</html>
